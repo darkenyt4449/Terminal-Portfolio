@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Terminal Portfolio - Ujjwal Kishor</title>
+</head>
+<body>
+    <div class="portfolio-layout">
+        <div class="profile-sidebar">
+            <div class="badge-container">
+                <div class="scanner-dock">
+                    <div class="hud-corner top-left"></div>
+                    <div class="hud-corner top-right"></div>
+                    <div class="hud-corner bottom-left"></div>
+                    <div class="hud-corner bottom-right"></div>
+                    <div class="hud-grid"></div>
+                    <div class="scanner-line"></div>
+                    <img src="id_card.png" alt="Ujjwal Kishor - Java Developer" class="developer-badge">
+                    <div class="glass-overlay"></div>
+                    <div class="telemetry-tag top">• SYS.READER // UKS-04</div>
+                    <div class="telemetry-tag bottom">SIGNAL: SECURE // 100% •</div>
+                </div>
+            </div>
+            <div class="status-panel">
+                <div class="status-indicator">
+                    <span class="status-dot online"></span>
+                    <span class="status-text">ACCESS GRANTED</span>
+                </div>
+                <div class="system-time" id="sidebar-time">SYS.TIME: --:--:--</div>
+            </div>
+        </div>
+        <div class="terminal-container">
+            <div class="terminal-output" id="output">
+                <div id="terminal-header-block"></div>
+                <div id="terminal-commands-block"></div>
+            </div>
+            <div class="terminal-input-line">
+                <span class="prompt" id="prompt-text"><span class="prompt-user">visitor@portfolio</span><span class="prompt-char">:</span><span class="prompt-dir">~</span><span class="prompt-char">$</span></span>
+                <div class="input-wrapper">
+                    <span id="typed-text"></span><span id="block-cursor" class="cursor"></span>
+                    <input type="text" id="terminal-input" autofocus autocomplete="off" spellcheck="false">
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js" defer></script>
+</body>
+</html>
